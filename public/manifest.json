@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Dịch Live Lớp Học",
+  "short_name": "Dịch Live",
+  "description": "Dịch trực tiếp bài giảng tiếng Nhật sang tiếng Việt cho lớp học chăm sóc trẻ và mầm non.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F8",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

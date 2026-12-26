@@ -1,0 +1,6 @@
+{
+  "name": "Dịch Live Lớp Học",
+  "description": "Ứng dụng dịch trực tiếp bài giảng tiếng Nhật sang tiếng Việt cho lớp học chăm sóc trẻ và mầm non, hỗ trợ ghi chú từ vựng và tóm tắt bài học.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
